@@ -1,0 +1,27 @@
+.project-visual {
+  height: auto;
+  aspect-ratio: 1338 / 618;
+  padding: 0;
+}
+
+.project-screenshot {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-visual .visual-index {
+  left: 12px;
+  bottom: 12px;
+  padding: 7px 9px;
+  color: var(--ink);
+  background: rgb(246 245 241 / 90%);
+}
+
+.project-rihla > .visual-rihla > .visual-pineapple {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  border: 0;
+}
